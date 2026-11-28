@@ -1,0 +1,4 @@
+spatial_analysis_of_supermarkets/data/*
+!spatial_analysis_of_supermarkets/data/.gitkeep
+*.duckdb
+*.duckdb.wal
