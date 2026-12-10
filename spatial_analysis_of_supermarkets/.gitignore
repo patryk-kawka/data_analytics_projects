@@ -1,4 +1,14 @@
-spatial_analysis_of_supermarkets/data/*
-!spatial_analysis_of_supermarkets/data/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
 *.duckdb
 *.duckdb.wal
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+assets/
